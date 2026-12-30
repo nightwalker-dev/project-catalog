@@ -1,0 +1,62 @@
+[
+  {
+    "id": "vision-board",
+    "title": "Vision Board Engine",
+    "language": "Python",
+    "description": "Real-time camera object tracking and move detection pipeline built with OpenCV.",
+    "tags": ["Computer vision", "AI", "OpenCV"],
+    "image": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?w=800&h=500&fit=crop",
+    "github": "https://github.com/example/vision-board",
+    "live": ""
+  },
+  {
+    "id": "type-flow",
+    "title": "TypeFlow Studio",
+    "language": "TypeScript",
+    "description": "Modular workflow builder with strict schema validation and live state inspection.",
+    "tags": ["TypeScript", "Workflows", "UI"],
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=500&fit=crop",
+    "github": "https://github.com/example/type-flow",
+    "live": "https://example.com/type-flow"
+  },
+  {
+    "id": "gesture-kit",
+    "title": "Gesture Control Kit",
+    "language": "Python",
+    "description": "Tracks hand landmarks from a live webcam stream using MediaPipe.",
+    "tags": ["Computer vision", "MediaPipe"],
+    "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=500&fit=crop",
+    "github": "https://github.com/example/gesture-kit",
+    "live": ""
+  },
+  {
+    "id": "feed-pulse",
+    "title": "FeedPulse",
+    "language": "JavaScript",
+    "description": "Lightweight browser dashboard for summarizing and filtering social feeds.",
+    "tags": ["JavaScript", "Web", "Analytics"],
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=500&fit=crop",
+    "github": "https://github.com/example/feed-pulse",
+    "live": ""
+  },
+  {
+    "id": "invoice-lite",
+    "title": "InvoiceLite",
+    "language": "JavaScript",
+    "description": "Fast client-side invoice generator with PDF export and tax breakdown.",
+    "tags": ["Web", "Finance"],
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=500&fit=crop",
+    "github": "https://github.com/example/invoice-lite",
+    "live": "https://example.com/invoice-lite"
+  },
+  {
+    "id": "core-sim",
+    "title": "CoreSim Scheduler",
+    "language": "C++",
+    "description": "Low-latency task scheduler and resource simulator written in modern C++20.",
+    "tags": ["C++", "Systems", "Simulation"],
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=500&fit=crop",
+    "github": "https://github.com/example/core-sim",
+    "live": ""
+  }
+]
